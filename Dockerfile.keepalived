@@ -1,0 +1,7 @@
+FROM alpine:latest
+
+RUN apk add --no-cache keepalived iproute2 procps
+
+RUN mkdir -p /var/log/keepalived && chmod 777 /var/log/keepalived
+
+ENTRYPOINT ["/bin/sh", "-c", "touch /var/log/keepalived/keepalived.log && keepalived -n -D -f /etc/keepalived/keepalived.conf --dont-fork --log-console 2>&1 | tee -a /var/log/keepalived/keepalived.log"]

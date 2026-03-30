@@ -1,0 +1,237 @@
+Sun Mar 29 17:30:56 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Sun Mar 29 17:30:56 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Sun Mar 29 17:30:56 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Sun Mar 29 17:30:56 2026:               '--log-console'
+Sun Mar 29 17:30:56 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Sun Mar 29 17:30:56 2026: Configuration file /etc/keepalived/keepalived.conf
+Sun Mar 29 17:30:56 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Sun Mar 29 17:30:56 2026: Starting VRRP child process, pid=12
+Sun Mar 29 17:30:56 2026: Registering Kernel netlink reflector
+Sun Mar 29 17:30:56 2026: Registering Kernel netlink command channel
+Sun Mar 29 17:30:56 2026: Assigned address 172.25.0.12 for interface eth0
+Sun Mar 29 17:30:56 2026: Registering gratuitous ARP shared channel
+Sun Mar 29 17:30:56 2026: (VI_1) removing VIPs.
+Sun Mar 29 17:30:56 2026: Startup complete
+Sun Mar 29 17:30:56 2026: (VI_1) removing VIPs.
+Sun Mar 29 17:30:56 2026: (VI_1) Entering BACKUP STATE (init)
+Sun Mar 29 17:30:56 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Sun Mar 29 17:30:56 2026: Script `chk_haproxy` now returning 1
+Sun Mar 29 17:30:56 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Sun Mar 29 17:30:59 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 07:40:21 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 07:40:21 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 07:40:21 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 07:40:21 2026:               '--log-console'
+Mon Mar 30 07:40:21 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 07:40:21 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 07:40:21 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 07:40:21 2026: Starting VRRP child process, pid=11
+Mon Mar 30 07:40:21 2026: Registering Kernel netlink reflector
+Mon Mar 30 07:40:21 2026: Registering Kernel netlink command channel
+Mon Mar 30 07:40:21 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 07:40:21 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 07:40:21 2026: Startup complete
+Mon Mar 30 07:40:21 2026: (VI_1) removing VIPs.
+Mon Mar 30 07:40:21 2026: (VI_1) removing VIPs.
+Mon Mar 30 07:40:21 2026: (VI_1) Entering BACKUP STATE (init)
+Mon Mar 30 07:40:21 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 07:40:21 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 07:40:21 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 07:40:24 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 07:45:17 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 07:45:17 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 07:45:17 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 07:45:17 2026:               '--log-console'
+Mon Mar 30 07:45:17 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 07:45:17 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 07:45:17 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 07:45:17 2026: Starting VRRP child process, pid=11
+Mon Mar 30 07:45:17 2026: Registering Kernel netlink reflector
+Mon Mar 30 07:45:17 2026: Registering Kernel netlink command channel
+Mon Mar 30 07:45:17 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 07:45:17 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 07:45:17 2026: (VI_1) removing VIPs.
+Mon Mar 30 07:45:17 2026: (VI_1) removing VIPs.
+Mon Mar 30 07:45:17 2026: (VI_1) Entering BACKUP STATE (init)
+Mon Mar 30 07:45:17 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 07:45:17 2026: Startup complete
+Mon Mar 30 07:45:17 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 07:45:17 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 07:45:21 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 08:49:55 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 08:49:55 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 08:49:55 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 08:49:55 2026:               '--log-console'
+Mon Mar 30 08:49:55 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 08:49:55 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 08:49:55 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 08:49:55 2026: Starting VRRP child process, pid=13
+Mon Mar 30 08:49:55 2026: Registering Kernel netlink reflector
+Mon Mar 30 08:49:55 2026: Registering Kernel netlink command channel
+Mon Mar 30 08:49:55 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 08:49:55 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 08:49:55 2026: Startup complete
+Mon Mar 30 08:49:55 2026: (VI_1) removing VIPs.
+Mon Mar 30 08:49:55 2026: (VI_1) removing VIPs.
+Mon Mar 30 08:49:55 2026: (VI_1) Entering BACKUP STATE (init)
+Mon Mar 30 08:49:55 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 08:49:55 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 08:49:55 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 08:49:58 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 08:52:37 2026: (VI_1) Receive advertisement timeout
+Mon Mar 30 08:52:37 2026: (VI_1) Entering MASTER STATE
+Mon Mar 30 08:52:37 2026: (VI_1) setting VIPs.
+Mon Mar 30 08:52:37 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 08:52:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:42 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:47 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 08:52:47 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:52 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 08:52:52 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 08:52:53 2026: (VI_1) Master received advert from 172.25.0.11 with higher priority 150, ours 100
+Mon Mar 30 08:52:53 2026: (VI_1) Entering BACKUP STATE
+Mon Mar 30 08:52:53 2026: (VI_1) removing VIPs.
+Mon Mar 30 09:38:34 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 09:38:34 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 09:38:34 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 09:38:34 2026:               '--log-console'
+Mon Mar 30 09:38:34 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 09:38:34 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 09:38:34 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 09:38:34 2026: Starting VRRP child process, pid=12
+Mon Mar 30 09:38:34 2026: Registering Kernel netlink reflector
+Mon Mar 30 09:38:34 2026: Registering Kernel netlink command channel
+Mon Mar 30 09:38:34 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 09:38:34 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 09:38:34 2026: (VI_1) removing VIPs.
+Mon Mar 30 09:38:34 2026: Startup complete
+Mon Mar 30 09:38:34 2026: (VI_1) removing VIPs.
+Mon Mar 30 09:38:34 2026: (VI_1) Entering BACKUP STATE (init)
+Mon Mar 30 09:38:34 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 09:38:34 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 09:38:34 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 09:38:37 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 10:10:35 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 10:10:35 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 10:10:35 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 10:10:35 2026:               '--log-console'
+Mon Mar 30 10:10:35 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 10:10:35 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 10:10:35 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 10:10:35 2026: Starting VRRP child process, pid=11
+Mon Mar 30 10:10:35 2026: Registering Kernel netlink reflector
+Mon Mar 30 10:10:35 2026: Registering Kernel netlink command channel
+Mon Mar 30 10:10:35 2026: WARNING - script `pidof` resolved by path search to `/bin/pidof`. Please specify full path.
+Mon Mar 30 10:10:35 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 10:10:35 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 10:10:35 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:10:35 2026: Startup complete
+Mon Mar 30 10:10:35 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:10:35 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 10:10:35 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 10:10:35 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 10:16:23 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 10:16:23 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 10:16:23 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 10:16:23 2026:               '--log-console'
+Mon Mar 30 10:16:23 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 10:16:23 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 10:16:23 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 10:16:23 2026: Starting VRRP child process, pid=12
+Mon Mar 30 10:16:23 2026: Registering Kernel netlink reflector
+Mon Mar 30 10:16:23 2026: Registering Kernel netlink command channel
+Mon Mar 30 10:16:23 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 10:16:23 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 10:16:23 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:16:23 2026: Startup complete
+Mon Mar 30 10:16:23 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:16:23 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 10:16:23 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 10:16:23 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 10:21:24 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 10:21:24 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 10:21:24 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 10:21:24 2026:               '--log-console'
+Mon Mar 30 10:21:24 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 10:21:24 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 10:21:24 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 10:21:24 2026: Starting VRRP child process, pid=13
+Mon Mar 30 10:21:24 2026: Registering Kernel netlink reflector
+Mon Mar 30 10:21:24 2026: Registering Kernel netlink command channel
+Mon Mar 30 10:21:24 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 10:21:24 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 10:21:24 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:21:24 2026: Startup complete
+Mon Mar 30 10:21:24 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:21:24 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 10:21:24 2026: Script `chk_haproxy` now returning 1
+Mon Mar 30 10:21:24 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Mon Mar 30 10:42:50 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 10:42:50 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 10:42:50 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 10:42:50 2026:               '--log-console'
+Mon Mar 30 10:42:50 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 10:42:50 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 10:42:50 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 10:42:50 2026: Starting VRRP child process, pid=29
+Mon Mar 30 10:42:50 2026: Registering Kernel netlink reflector
+Mon Mar 30 10:42:50 2026: Registering Kernel netlink command channel
+Mon Mar 30 10:42:50 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 10:42:50 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 10:42:50 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:42:50 2026: Startup complete
+Mon Mar 30 10:42:50 2026: (VI_1) removing VIPs.
+Mon Mar 30 10:42:50 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 10:42:50 2026: VRRP_Script(chk_haproxy) succeeded
+Mon Mar 30 10:42:50 2026: (VI_1) Entering BACKUP STATE
+Mon Mar 30 10:42:50 2026: VI_1: sending gratuitous ARP for 172.25.0.12
+Mon Mar 30 10:42:50 2026: Sending gratuitous ARP on eth0 for 172.25.0.12
+Mon Mar 30 10:42:54 2026: (VI_1) master set to 172.25.0.11
+Mon Mar 30 10:54:32 2026: (VI_1) Receive advertisement timeout
+Mon Mar 30 10:54:32 2026: (VI_1) Entering MASTER STATE
+Mon Mar 30 10:54:32 2026: (VI_1) setting VIPs.
+Mon Mar 30 10:54:32 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 10:54:32 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:32 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:32 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:32 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:32 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 10:54:37 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Mon Mar 30 11:05:48 2026: (VI_1) Master received advert from 172.25.0.11 with higher priority 150, ours 100
+Mon Mar 30 11:05:48 2026: (VI_1) Entering BACKUP STATE
+Mon Mar 30 11:05:48 2026: (VI_1) removing VIPs.
+Mon Mar 30 11:18:14 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Mon Mar 30 11:18:14 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Mon Mar 30 11:18:14 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Mon Mar 30 11:18:14 2026:               '--log-console'
+Mon Mar 30 11:18:14 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Mon Mar 30 11:18:14 2026: Configuration file /etc/keepalived/keepalived.conf
+Mon Mar 30 11:18:14 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Mon Mar 30 11:18:14 2026: Starting VRRP child process, pid=29
+Mon Mar 30 11:18:14 2026: Registering Kernel netlink reflector
+Mon Mar 30 11:18:14 2026: Registering Kernel netlink command channel
+Mon Mar 30 11:18:14 2026: Assigned address 172.25.0.12 for interface eth0
+Mon Mar 30 11:18:14 2026: Registering gratuitous ARP shared channel
+Mon Mar 30 11:18:14 2026: Startup complete
+Mon Mar 30 11:18:14 2026: (VI_1) removing VIPs.
+Mon Mar 30 11:18:14 2026: (VI_1) removing VIPs.
+Mon Mar 30 11:18:14 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Mon Mar 30 11:18:14 2026: VRRP_Script(chk_haproxy) succeeded
+Mon Mar 30 11:18:14 2026: (VI_1) Entering BACKUP STATE
+Mon Mar 30 11:18:14 2026: VI_1: sending gratuitous ARP for 172.25.0.12
+Mon Mar 30 11:18:14 2026: Sending gratuitous ARP on eth0 for 172.25.0.12
+Mon Mar 30 11:18:17 2026: (VI_1) master set to 172.25.0.11
